@@ -50,7 +50,14 @@ Nowadays is commmon to find groups of developers (like us) working  together in 
 
 ###Comments and documentation
 
-1. Every file in the project will begin with a legal disclaimer and licence.
+1. Every file in the project will begin with a legal disclaimer and licence (see at the end of the section).
+
+2. Please follow Doxygen documentation rules for documenting classes and methods.
+
+3. Use `/* This is a comment*/` for stating comments instead of `// This is a comment.`
+
+4. Document all you can, including private members. Use as muuch references to research papers as you can. Avoid citing poor trusting sources.
+
 
 ```c++
 /*
@@ -78,12 +85,6 @@ Nowadays is commmon to find groups of developers (like us) working  together in 
     SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 */
 ```
-
-2. Please follow Doxygen documentation rules for documenting classes and methods.
-
-3. Use `/* This is a comment*/` for stating comments instead of `// This is a comment.`
-
-4. Document all you can, including private members. Use as muuch references to research papers as you can. Avoid citing poor trusting sources.
 
 ### Versioning
 
