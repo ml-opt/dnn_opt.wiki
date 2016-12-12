@@ -4,6 +4,8 @@ In this section you will read everything you need to know if you want to contrib
 
 If you want to contribute you can make a fork of this repository and then create a new pull request. The reviewers of the repository may request several changes to your code. Please be patient and try to solve each request.
 
+When making a pull request, select the proper base branch to merge with. Try to contribute to branchs of the already opened pull requests.
+
 ##Basic gideline
 
 1. Try to use as much as you can smart pointers. Smart pointers usually avoids several issues related to memory usage.
